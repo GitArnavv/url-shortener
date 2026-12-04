@@ -1,0 +1,17 @@
+# Exclude unrelated portfolio workspace directory
+portfolio-main/
+
+# Backend build outputs
+url-shortener-api/target/
+
+# Frontend dependencies and build outputs
+url-shortener-web/node_modules/
+url-shortener-web/dist/
+
+# Environment and editor files
+.env
+.env.*
+*.log
+.DS_Store
+.idea/
+.vscode/
